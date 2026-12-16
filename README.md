@@ -9,7 +9,8 @@ Open it: https://viniapk00.github.io/groceyes/
 - **Product check**: a verdict for your profile, the ingredient behind it, and a product you can buy instead.
 - **Scan & add product**: scan a barcode (camera or photo) among the registry's barcodes, or add a product by typing
   its ingredient list; it is labelled in the page with the same dictionary and rules as the database.
-- **Ingredient filter** and **Eligible catalog**: what your profile leaves you, exact over all products.
+- **My inventory**: the products you selected, checked again whenever you apply a new profile.
+- **Ingredient filter** and **Eligible catalog**: what your profile leaves you, exact over all products; every list shows only what passes it.
 
 `index.html` holds the dashboard and its data; `scan.json` (barcodes) and `words.json` (ingredient dictionary) load
 when you first scan or add a product. Barcode reading: ZXing (`zxing-0.21.3.min.js`, Apache License 2.0).
